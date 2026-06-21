@@ -13,7 +13,9 @@ const roboto = Roboto({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://08-zustand.vercel.app"),
+  metadataBase: new URL(
+    "https://08-zustand-1506n3cgx-mariia-fs-projects.vercel.app/",
+  ),
   title: "NoteHub — manage your notes",
   description:
     "NoteHub is a simple and efficient application for creating, organizing and managing your notes.",
